@@ -12,6 +12,14 @@ from pathlib import Path
 
 import streamlit as st
 
+import sys
+from pathlib import Path
+
+# Ensure repo root is on sys.path (needed for Streamlit Cloud)
+_repo_root = str(Path(__file__).resolve().parent.parent)
+if _repo_root not in sys.path:
+    sys.path.insert(0, _repo_root)
+
 from stf_ocr.ocr import ocr_pdf, ocr_to_searchable_pdf
 from stf_ocr.parser import clean
 from stf_ocr.triage import triage_pdf, TriageResult, PdfType
