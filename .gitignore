@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.streamlit/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+*.tmp
+*.pdf
+*_ocr.txt
+*_clean.txt
+*_raw.txt
+*_searchable.pdf
